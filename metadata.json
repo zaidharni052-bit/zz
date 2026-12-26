@@ -1,0 +1,6 @@
+{
+  "name": "SOVRAN Menswear",
+  "description": "Modern luxury menswear boutique featuring architectural outerwear, tailored apparel, trousers, footwear, and refined accessories.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
